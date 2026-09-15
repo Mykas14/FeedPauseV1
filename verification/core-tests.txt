@@ -1,0 +1,61 @@
+PASS: Initial allowance applies immediately
+PASS: Maximum allowance accepted
+PASS: Zero allowance rejected
+PASS: Negative allowance rejected
+PASS: Over maximum rejected
+PASS: Exhaustion is inclusive at exact limit
+PASS: No early block
+PASS: Unconfigured user is never blocked
+PASS: Increasing limit cannot bypass today's block
+PASS: Lower limit also starts tomorrow
+PASS: Pending allowance applies at midnight
+PASS: Pending allowance applies after days away
+PASS: Applied pending allowance is cleared
+PASS: Unchanged allowance carries to next day
+PASS: Latest scheduled change wins
+PASS: Backward date does not apply tomorrow's allowance
+PASS: Foreground interval
+PASS: Switching apps stops time without a pause event
+PASS: Repeated resume does not duplicate time
+PASS: Unrelated pause does not end TikTok
+PASS: Screen off stops time
+PASS: Lock stops time even while display stays on
+PASS: Screen on while locked does not count
+PASS: Unlock resumes remaining foreground app
+PASS: Shutdown ends previous session
+PASS: Unexpected restart does not bridge downtime
+PASS: Session crossing midnight is clipped
+PASS: Missing resume does not invent earlier usage
+PASS: Empty history is distinguishable from observed zero
+PASS: Both standard TikTok packages count
+PASS: Other apps and Lite are excluded
+PASS: Out of order events are sorted
+PASS: Future events are excluded
+PASS: Replaying history and live spans cannot double count
+PASS: Blocking overlay time is excluded
+PASS: Live background observation overrides lagged history
+PASS: Exclusions can split intervals
+PASS: Touching exclusions do not remove extra time
+PASS: Multiple overlapping exclusions merge
+PASS: Midnight resets used duration
+PASS: Invalid spans ignored
+PASS: Local midnight uses device timezone
+PASS: Daylight saving day boundaries
+PASS: Opening exhausted TikTok requests the block
+PASS: Every reopening requests the block again
+PASS: Permission removal removes block and stops observation
+PASS: Permission restoration reinstates exhausted block
+PASS: Unavailable history marks monitoring inactive
+PASS: Empty available history can still use live monitoring
+PASS: Unconfigured allowance never blocks
+PASS: Interrupted service stops protection
+PASS: Leaving TikTok removes block and stops count
+PASS: Screen lock removes block and stops count
+PASS: New day's unused allowance releases block
+PASS: Ordinary monotonic sample is recorded
+PASS: Backward wall clock does not produce negative usage
+PASS: Forward wall clock jump does not invent usage
+PASS: Mismatched wall and elapsed clocks are rejected
+PASS: Long process suspension defers to system history
+
+59 core tests passed.

@@ -1,0 +1,46 @@
+outputs\FeedPause\app\src\main\kotlin\org\feedpause\app\MonitorService.kt:148:18: warning: 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+            view.announceForAccessibility("You've reached today's TikTok limit. Access returns at midnight.")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+outputs\FeedPause\app\src\main\kotlin\org\feedpause\app\UsageRepository.kt:72:10: warning: 'fun unsafeCheckOpNoThrow(p0: String, p1: Int, p2: String): Int' is deprecated. Deprecated in Java.
+        .unsafeCheckOpNoThrow(AppOpsManager.OPSTR_GET_USAGE_STATS, Process.myUid(), context.packageName) == AppOpsManager.MODE_ALLOWED
+         ^^^^^^^^^^^^^^^^^^^^
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/C:/Users/Mich/AppData/Local/Android/Sdk/build-tools/36.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/C:/Users/Mich/AppData/Local/Android/Sdk/build-tools/36.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+package: name='org.feedpause.app' versionCode='1' versionName='0.1.0-offline' platformBuildVersionName='17' platformBuildVersionCode='37' compileSdkVersion='37' compileSdkVersionCodename='17'
+sdkVersion:'29'
+targetSdkVersion:'35'
+uses-permission: name='android.permission.PACKAGE_USAGE_STATS'
+application-label:'FeedPause'
+application-icon-160:'res/drawable/ic_launcher.xml'
+application: label='FeedPause' icon='res/drawable/ic_launcher.xml'
+launchable-activity: name='org.feedpause.app.MainActivity'  label='' icon=''
+feature-group: label=''
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+provides-component:'accessibility'
+main
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--'
+densities: '160'
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA256          20BD1DC2A30DF615059E087AE5DA0290BEA988B51860435A98CF719AF653B765       C:\Users\Mich\Documents\Codex\20…
+Built offline native-UI APK: C:\Users\Mich\Documents\Codex\2026-09-14\can\outputs\FeedPause-debug.apk

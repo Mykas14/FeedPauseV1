@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">FeedPause</string>
+    <string name="service_description">FeedPause uses app window changes to time TikTok and show a blocking screen after your daily allowance. It does not read screen text, videos, or messages. Usage stays on this phone. This is a voluntary screen-time tool, not an accessibility aid. You can turn it off in Android Settings.</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#225C49</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F7F8F2</item>
+        <item name="android:navigationBarColor">#F7F8F2</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
